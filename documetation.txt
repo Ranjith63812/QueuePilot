@@ -1,0 +1,88 @@
+# Multi-Form & Workflow Automation System  
+### Using Playwright and Node.js
+
+## 1. Project Overview
+This project aims to build a **professional, queue-based browser automation system** using **Playwright** and a modern **Node.js stack**.
+
+The system automates structured web workflows such as:
+- Registration forms
+- Application forms
+- Insurance or government portals
+- Multi-step workflows
+- Document upload–based submissions
+
+The solution is designed to be **resume-safe**, **fault-tolerant**, and **extensible**, making it suitable for real-world automation use cases.
+
+---
+
+## 2. Key Features
+- Queue-based task execution (one task at a time)
+- Playwright-powered browser automation
+- Persistent task storage using PostgreSQL
+- Resume and recovery support after server restart
+- Execution status tracking (Pending / Processing / Completed / Failed)
+- Modular backend architecture
+- Future-ready for UI dashboard and advanced workflows
+
+---
+
+## 3. Technology Stack
+
+### Backend
+- Node.js
+- Express.js
+- Playwright
+- PostgreSQL
+- Nodemon
+
+### Frontend (Planned)
+- React.js
+
+---
+
+## 4. Project Structure
+
+MULTI-FORM-AUTOMATION
+│
+├── backend
+│ ├── src
+│ │ ├── automation
+│ │ ├── config
+│ │ ├── controllers
+│ │ ├── models
+│ │ ├── queue
+│ │ ├── routes
+│ │ └── server.js
+│ ├── .env
+│ ├── package.json
+│ └── package-lock.json
+│
+├── database
+│ └── schema.sql
+│
+├── frontend
+│ └── src
+│ ├── components
+│ ├── pages
+│ └── services
+│
+└── README.md
+
+
+---
+
+## 5. Current Implementation Status
+✔ Project folder structure created  
+✔ Backend initialized with Node.js and Express  
+✔ Playwright integrated for browser automation  
+✔ Environment configuration setup  
+✔ Backend server running successfully on localhost  
+
+---
+
+## 6. Next Steps
+- PostgreSQL database connection
+- Queue-based task execution logic
+- Task status lifecycle implementation
+- Basic Playwright automation workflow
+- API endpoints for task management
